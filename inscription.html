@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sti2024</title>
+  <link rel="stylesheet" href="mesStyles.css">
+  <script src="mesControles.js"></script>
+</head>
+
+<body>
+  <form action="inscription.php" method="POST" onsubmit="return inscription();">
+    <fieldset>
+      <legend>Inscription</legend>
+      <table>
+
+        <tr>
+          <td><label>Nom</label></td>
+          <td><input type="text" name="nom" id="nom" class="b2"></td>
+        </tr>
+
+        <tr>
+          <td><label>Adresse email</label></td>
+          <td><input type="email" name="email" id="email" class="b2"></td>
+        </tr>
+
+        <tr>
+          <td><label>Date de naissance</label></td>
+          <td><input type="date" name="da" id="da"></td>
+        </tr>
+
+        <tr>
+          <td><label>Genre</label></td>
+          <td>
+            <input type="radio" name="genre" id="m" value="M"> Masculin
+            <input type="radio" name="genre" id="f" value="F"> Feminin
+          </td>
+        </tr>
+
+        <tr>
+          <td><label>Mot de passe</label></td>
+          <td><input type="password" name="mdp" id="mdp" class="b2"></td>
+        </tr>
+
+        <tr>
+          <td><label>Retaper le mot de passe</label></td>
+          <td><input type="password" name="mdp" id="rmdp" class="b2"></td>
+        </tr>
+
+        <tr>
+          <td>
+            <input type="reset" value="Annuler">
+            <input type="submit" value="Enregistrer">
+          </td>
+        </tr>
+
+      </table>
+    </fieldset>
+  </form>
+</body>
+
+</html>
